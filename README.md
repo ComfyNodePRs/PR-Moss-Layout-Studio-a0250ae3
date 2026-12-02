@@ -2,6 +2,8 @@
 
 A unified, streamlined ComfyUI custom node for **MOSS-Image** layout-controlled image generation. It combines bounding-box drawing, MOSS-Image JSON layout compilation (`abs_centralized` / `yxyx`), and readable prompt inspection into a single dual-column interactive node.
 
+![Moss-Layout-Studio Preview](assets/preview.jpg)
+
 ## Installation
 
 ### Via ComfyUI-Manager / Comfy Registry
